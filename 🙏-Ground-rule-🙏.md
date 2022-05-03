@@ -31,9 +31,15 @@
 ### 👨🏻‍💻 코드의 클래스 부모 자식간 선언을 다음과 같이 직관적으로 작성한다. 
 
 예 : 메인페이지 - 헤더 - front , back
+
 < main_page
+
 <  mp_header
+
 <    mp_h_front
+
 <      mp_h_f_txt
+
 <      mp_h_f_search_box
+
 <    mp_h_back
