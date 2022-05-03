@@ -20,7 +20,7 @@
 ## 👊 Hard Skill
 ### 👨🏻‍💻 Git commit을 issue 단위로 관리를 하자!! < issue를 내고 작업을 하고 issue 번호를 매기기
 
-### 👨🏻‍💻 1일 최소 1commit! > 잔디를 꾸준히 깔아보자
+### 👨🏻‍💻 1일 최소 1 commit! > 잔디를 꾸준히 깔아보자
 
 ### 👨🏻‍💻 commit 전에 pull request를 진행 < 관리자가 추가적으로 구현해야 하는 것 등을 파악
 
