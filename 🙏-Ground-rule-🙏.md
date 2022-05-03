@@ -32,14 +32,14 @@
 
 예 : 메인페이지 - 헤더 - front , back
 
-> main_page
+`> main_page`
 
->  mp_header
+`>  mp_header`
 
->    mp_h_front
+`>    mp_h_front`
 
->      mp_h_f_txt
+`>      mp_h_f_txt`
 
->      mp_h_f_search_box
+`>      mp_h_f_search_box`
 
->    mp_h_back
+`>    mp_h_back`
