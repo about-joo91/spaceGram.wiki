@@ -20,6 +20,8 @@
 ## 👊 Hard Skill
 ### 👨🏻‍💻 Git commit을 issue 단위로 관리를 하자!! < issue를 내고 작업을 하고 issue 번호를 매기기
 
+### 👨🏻‍💻 1일 최소 1커밋! > 잔디를 꾸준히 깔아보자
+
 ### 👨🏻‍💻 commit 전에 pull request를 진행 < 관리자가 추가적으로 구현해야 하는 것 등을 파악
 
 ### 👨🏻‍💻 목업에 대하여 굉장히 세세하게 작성하기 ( class, id값도 미리 정함 ) < 주석을 생활화 하자 !! ( 팀을 위해서도 ) (현업에서는 주석을 잘 안단다.)
@@ -35,12 +37,12 @@
 한 번 선언된 말은 제일 첫 글자를 따서 줄인다.
 ```> main_page```
 
-```>  mp_header```
+```>>   mp_header```
 
-```>    mp_h_front```
+```>>>     mp_h_front```
 
-```>      mp_h_f_txt```
+```>>>>       mp_h_f_txt```
 
-```>      mp_h_f_search_box```
+```>>>>      mp_h_f_search_box```
 
-```>    mp_h_back```
+```>>>     mp_h_back```
