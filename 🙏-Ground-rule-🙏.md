@@ -17,7 +17,7 @@
 
  < 각자의 작업시간을 방해하지 않도록  채팅, 마이크 사용을 자제하여 상태메세지 활용
 
-## Hard Skill
+## 👋 Hard Skill
 ### 👨🏻‍💻 Git commit을 issue 단위로 관리를 하자!! < issue를 내고 작업을 하고 issue 번호를 매기기
 
 ### 👨🏻‍💻 commit 전에 pull request를 진행 < 관리자가 추가적으로 구현해야 하는 것 등을 파악
